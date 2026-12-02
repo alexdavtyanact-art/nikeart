@@ -1,0 +1,38 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Montserrat, sans-serif;
+}
+
+a,
+button {
+    text-decoration: none;
+    color: inherit;
+    cursor: pointer;
+}
+
+header {
+    display: flex;
+    align-items: center;
+    gap: 70px;
+    padding: 12px 20px;
+}
+
+.logo {
+    width: 100%;
+    height: auto;
+    display: block;
+    padding: 50px 80px;
+}
+
+nav ul {
+    display: flex;
+    flex-direction: row;
+    gap: 44px;
+    list-style: none;
+    font-weight: 400;
+}
